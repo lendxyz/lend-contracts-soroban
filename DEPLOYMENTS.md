@@ -5,8 +5,8 @@
 
 | Network          | Address                                    |
 | ---------------- | ------------------------------------------ |
-| Mainnet         | CBJ6ECNXWX3JEIDV35KL3LB3AS4BOO23E5I4AHWNTPLEMEVAHBV4WBYM |
-| Testnet | CD7FI3F7HQJ2POJF6V2KVDT7Z5IJCH6A57XUE6YNUTE3D5PYMX2ZDXZQ |
+| Mainnet         | CC6NTCSB4UAP6AJB2GO4W3DRW6MECIWOMQVUC5I47C6PRDTSSTSC3RFM |
+| Testnet | CDXTF35GUJUJLEHYIZH2BRS3TN5QLEOZEQ6H2JYJMW7XOWGLNNI43B67 |
 
 
 ## OpLend
@@ -15,8 +15,8 @@ NOTE: This is only the uploaded WASM hash used by the factory to make actual dep
 
 | Network          | Address                                    |
 | ---------------- | ------------------------------------------ |
-| Mainnet         | 304d156847955422d8bc09519038d30c76512cbe7c8c20a51b41c2ef833d2b8a |
-| Testnet | 304d156847955422d8bc09519038d30c76512cbe7c8c20a51b41c2ef833d2b8a |
+| Mainnet         | c358cc04f75e9d1594ab59e9613ddbb4d95fbd5d4eeb3954f9bfcf1670ca0b25 |
+| Testnet | c358cc04f75e9d1594ab59e9613ddbb4d95fbd5d4eeb3954f9bfcf1670ca0b25 |
 
 
 ## Rewards USD
@@ -33,7 +33,7 @@ NOTE: This is only the uploaded WASM hash used by the factory to make actual dep
 
 | Network          | Address                                    |
 | ---------------- | ------------------------------------------ |
-| Mainnet         | TBD |
+| Mainnet         | CAJWP4I2ZTVEP7AWBUIUK3IRART54TQ2JZKLNONIAAPYYHC4VAJ7UN3Z |
 | Testnet | CCGU65QF46HQM4E3IUVNKWKAD54C4XRWMRTUV3TTBTIRJABB2UEIVVRA |
 
 
